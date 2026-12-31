@@ -4,7 +4,7 @@ Algoritmo de reconstruccion mediante una transformada de fourier rápida no unif
 
 ## Dependencias
 
-Solo se usan paquetes disponibles en Magripy (numpy), a excepción de (finufft)[https://pypi.org/project/finufft/]. Instalar mediante:
+Solo se usan paquetes disponibles en Magripy (numpy), a excepción de [finufft](https://pypi.org/project/finufft/). Instalar mediante:
 ```
 pip install finufft
 ```
@@ -24,7 +24,7 @@ iData = non_linear_rec(kData)
 
 ## `par` format
 
-La función de preparación recibe los parámetros del experimentos. Los parámetros que asumen un formato estándar son
+La función de preparación recibe los parámetros del experimento. Los parámetros que asumen un formato estándar son
 
 - `par.FOVx`: FOV de adquisición en x.
 - `par.FOVy`: FOV de adquisición en y.
@@ -43,7 +43,10 @@ Para funcionar correctamente, se añaden los siguientes parámetros
 - `par.reconDegree`: Grado del ajuste polinómico. int, por defecto 5.
 - `par.reconApodization`: Activar la ventana de apodización coseno². bool, por defecto False.
 
-**TODO**: Función para seleccionar estos parámetros automáticamente en UI.
+## Pendiente
 
-**TODO**: Si se elige gradientes solo lineales ideales, cambiar el algoritmo a FFT. Esto mejoraría el rendimiento si se decide no hacer corrección.
+- [ ] Función para seleccionar estos parámetros automáticamente en UI.
 
+- [ ] Si se elige gradientes solo lineales ideales, cambiar el algoritmo a FFT. Esto mejoraría el rendimiento si se decide no hacer corrección.
+
+- [ ] Reconstrucción 3D. Idealmente implementado en la misma función.
