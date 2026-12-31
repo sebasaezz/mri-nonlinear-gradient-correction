@@ -1,0 +1,7 @@
+# Ignorar todo
+*
+
+# Archivos permitidos
+!.gitignore
+!README.md
+!non_linear_rec.py
